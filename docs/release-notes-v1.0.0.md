@@ -14,6 +14,20 @@ The first public release of the Ranch-Geek Windows desktop converter for Brother
 - **Ranch-Geek footer button:** opens Facebook, PayPal, and Telegram automatically in the default browser.
 - **Local by design:** no accounts, telemetry, or uploads.
 
+## Screenshots
+
+English interface — CWPRJ → layered SVG with automatic divider guides:
+
+![English interface, CWPRJ to SVG](https://raw.githubusercontent.com/Chimiscuilo123/cwprj-svg-converter/main/assets/screenshots/cwprj-to-svg.png)
+
+English interface — vector SVG → editable CWPRJ project:
+
+![English interface, SVG to CWPRJ](https://raw.githubusercontent.com/Chimiscuilo123/cwprj-svg-converter/main/assets/screenshots/svg-to-cwprj.png)
+
+Portuguese interface — the same project and features localized live:
+
+![Portuguese interface, CWPRJ to SVG](https://raw.githubusercontent.com/Chimiscuilo123/cwprj-svg-converter/main/assets/screenshots/portuguese-interface.png)
+
 ## Download
 
 Download **`CWPRJ_a_SVG.exe`** or the portable ZIP from the assets below.
