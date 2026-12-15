@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320mm" height="220mm" viewBox="0 0 320 220">
+<g id="orbit-mark">
+<ellipse cx="64" cy="61" rx="39" ry="18" fill="#243642" transform="rotate(-28 64 61)"/>
+<ellipse cx="64" cy="61" rx="33" ry="11" fill="#FCFAF4" transform="rotate(-28 64 61)"/>
+<circle cx="64" cy="61" r="25" fill="#243642"/>
+<circle cx="64" cy="61" r="17" fill="#82CEC2"/>
+<circle cx="79" cy="48" r="9" fill="#278E88"/>
+</g>
+<g id="hex-bolt">
+<polygon points="190.31,78.50 160.00,96.00 129.69,78.50 129.69,43.50 160.00,26.00 190.31,43.50" fill="#243642"/>
+<polygon points="181.65,73.50 160.00,86.00 138.35,73.50 138.35,48.50 160.00,36.00 181.65,48.50" fill="#82CEC2"/>
+<circle cx="160" cy="61" r="14" fill="#278E88"/>
+<circle cx="160" cy="61" r="7" fill="#243642"/>
+</g>
+<g id="target-signal">
+<circle cx="256" cy="61" r="35" fill="#243642"/>
+<circle cx="256" cy="61" r="29" fill="#82CEC2"/>
+<circle cx="256" cy="61" r="26" fill="#278E88"/>
+<circle cx="256" cy="61" r="21" fill="#82CEC2"/>
+<circle cx="256" cy="61" r="17" fill="#243642"/>
+<circle cx="256" cy="61" r="10" fill="#278E88"/>
+<circle cx="256" cy="61" r="5" fill="#FCFAF4"/>
+<circle cx="256" cy="61" r="2.5" fill="#243642"/>
+</g>
+<g id="compass-star">
+<polygon points="64.00,118.00 73.19,143.81 99.00,153.00 73.19,162.19 64.00,188.00 54.81,162.19 29.00,153.00 54.81,143.81" fill="#243642"/>
+<polygon points="64.00,136.00 68.24,148.76 81.00,153.00 68.24,157.24 64.00,170.00 59.76,157.24 47.00,153.00 59.76,148.76" fill="#278E88"/>
+</g>
+<g id="exchange-arrows">
+<polygon points="128,138 184,138 184,128 202,145 184,162 184,152 128,152" fill="#278E88"/>
+<polygon points="192,164 136,164 136,154 118,171 136,188 136,178 192,178" fill="#243642"/>
+</g>
+<g id="layer-stack">
+<polygon points="256,123 286,139 256,155 226,139" fill="#243642"/>
+<polygon points="256,141 286,157 256,173 226,157" fill="#278E88"/>
+<polygon points="256,159 286,175 256,191 226,175" fill="#82CEC2"/>
+</g>
+</svg>

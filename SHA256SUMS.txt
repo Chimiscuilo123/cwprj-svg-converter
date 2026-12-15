@@ -1,0 +1,2 @@
+9c31c8922cd56cc08eec1211c3f9f72df9c1fae09e6a56813b22ffd4c22e0f0f  CWPRJ_a_SVG.exe
+8799efc97c6be3eed50e90caceb5f2c671b695c27569dc6d9f6d19d8f149c110  CWPRJ_a_SVG-v1.0.0-windows-x64.zip
